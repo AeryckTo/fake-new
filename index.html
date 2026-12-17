@@ -2,31 +2,33 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Un nouveau magasin vendant de l’air va ouvrir à Lyon – Luxe &amp; Horizons</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Bandeau du haut -->
-  <div class="topbar">
-    <div class="container topbar__inner">
+  <div class="barre-haut">
+    <div class="conteneur barre-haut-contenu">
       <span>Dimanche 13 décembre 2026</span>
-      <span class="topbar__links"><a href="#">Newsletters</a><a href="#">S’abonner</a><a href="#" class="btn-login">Se connecter</a></span>
+      <div class="barre-haut-liens">
+        <a href="#">Newsletters</a>
+        <a href="#">S’abonner</a>
+        <a href="#" class="btn-connexion">Se connecter</a>
+      </div>
     </div>
   </div>
 
-  <!-- En-tête -->
-  <header class="masthead">
-    <div class="container masthead__inner">
+  <header class="entete">
+    <div class="conteneur logo-zone">
       <img src="images/logo.png" alt="Luxe &amp; Horizons – Actualités, Société, Tendances">
     </div>
-    <nav class="nav">
-      <ul class="container nav__list">
+    <nav class="menu">
+      <ul class="conteneur menu-liste">
         <li><a href="#">À la une</a></li>
         <li><a href="#">Société</a></li>
         <li><a href="#">Économie</a></li>
-        <li><a href="#" class="is-active">Luxe</a></li>
+        <li><a href="#" class="actif">Luxe</a></li>
         <li><a href="#">Horizon</a></li>
         <li><a href="#">Mode</a></li>
         <li><a href="#">Tendances</a></li>
@@ -35,22 +37,19 @@
     </nav>
   </header>
 
-  <main class="container layout">
+  <main class="conteneur page-principale">
 
-    <!-- Article -->
     <article class="article">
-      <p class="sponsored"><span class="sponsored__tag">Article sponsorisé</span> En partenariat avec Purif’air</p>
+      <p class="categorie">Luxe · Lyon</p>
+      <h1 class="article-titre">Un nouveau magasin vendant de l’air va ouvrir à Lyon</h1>
+      <p class="chapeau">Le 6 janvier 2027, la boutique Purif’air ouvrira ses portes dans le 2<sup>e</sup> arrondissement. Derrière l’enseigne, un groupe chinois qui a fait fortune avec les bouteilles d’air pur, devenues un produit de luxe en Chine.</p>
 
-      <p class="kicker">Luxe · Lyon</p>
-      <h1 class="article__title">Un nouveau magasin vendant de l’air va ouvrir à Lyon</h1>
-      <p class="article__lede">Le 6 janvier 2027, la boutique Purif’air ouvrira ses portes dans le 2<sup>e</sup> arrondissement. Derrière l’enseigne, un groupe chinois qui a fait fortune avec les bouteilles d’air pur, devenues un produit de luxe en Chine.</p>
-
-      <div class="article__meta">
+      <div class="infos-article">
         <span>Par <strong>la rédaction de Luxe &amp; Horizons</strong></span>
         <span>Publié le 13 décembre 2026 à 11 h 00</span>
       </div>
 
-      <figure class="figure figure--wide">
+      <figure class="illustration">
         <img src="images/respirer-air.jpg" alt="Une personne respire l’air d’une bouteille avec un masque">
         <figcaption>Respirer l’air en bouteille : une expérience bientôt proposée à Lyon. <span class="credit">Photo : Purif’air</span></figcaption>
       </figure>
@@ -60,7 +59,7 @@
       <h2>Vendre de l’air, une blague touristique</h2>
       <p>L’idée de vendre de l’air était au départ une blague, qui a d’ailleurs donné son nom à l’expression « vendre du vent », pour dire que l’on fait de grandes promesses pour rien. Dans certaines régions du monde, on vend aux touristes de l’air en bouteille, comme en Andorre, où l’air peut être acheté en bouteille comme souvenir de luxe.</p>
 
-      <figure class="figure figure--contain">
+      <figure class="illustration illustration-entiere">
         <img src="images/air-andorre.jpg" alt="Une bouteille d’air vendue comme souvenir en Andorre">
         <figcaption>L'Air du Pas de la Casa vendu en bouteille</figcaption>
       </figure>
@@ -68,7 +67,7 @@
       <h2>D’une blague à un produit de luxe</h2>
       <p>Quelques entrepreneurs ont eu l’idée ingénieuse de prendre cette blague pour un vrai produit, notamment pour les pays les plus pollués, où les habitants auraient besoin d’un meilleur air, comme la Chine ou l’Inde. Et c’est exactement ce qu’a fait Vitality Air, un groupe canadien qui vend en Chine de l’air des montagnes du Canada.</p>
 
-      <figure class="figure figure--contain">
+      <figure class="illustration illustration-entiere">
         <img src="images/vitality-air.jpg" alt="Trois bouteilles d’air Vitality Air">
         <figcaption>Les bouteilles de Vitality Air</figcaption>
       </figure>
@@ -90,51 +89,64 @@
       <h2>Test du produit et verdict</h2>
       <p>Notre équipe a eu la chance d’essayer le produit de Purif’air avant sa sortie officielle en France. À noter que le produit en France est plus basé sur le plaisir de celui qui respire l’air, alors qu’en Chine il est axé sur la santé et le bien-être. L’idée est de toucher un public plus large. Notre équipe a pu tester le produit, qui transmet toute la légèreté et la fraîcheur des Alpes, là où l’entreprise va chercher son air.</p>
 
-      <aside class="offer">
-        <p class="offer__label">Offre d’ouverture</p>
-        <p class="offer__text">La semaine de l’ouverture, <strong>2 bouteilles achetées, 1 offerte.</strong></p>
+      <aside class="encart-offre">
+        <p class="offre-titre">Offre d’ouverture</p>
+        <p class="offre-promo">La semaine de l’ouverture, <strong>2 bouteilles achetées, 1 offerte.</strong></p>
         <p>Soyez les premiers Européens à essayer ce nouveau produit de mode.</p>
       </aside>
     </article>
 
-    <!-- Colonne latérale -->
-    <aside class="sidebar">
-      <section class="box">
-        <h2 class="box__title">Les plus lus</h2>
-        <ol class="toplist">
-          <li><a href="#">Mode : Les chronologie des mode de l'année 2026</a></li>
-          <li><a href="#">Luxe : Top 10 des objects de luxe les plus insolites</a></li>
-          <li><a href="#">Horizon : les nouvelles tendances venues d’Asie</a></li>
-          <li><a href="#">Societe : La France toujours leader mondiale de la mode et du luxe</a></li>
-          <li><a href="#">Societe : L'IA met-elle en péril le secteur de la mode?</a></li>
+    <aside class="colonne-droite">
+      <section class="bloc-sidebar">
+        <h2 class="titre-sidebar">Les plus lus</h2>
+        <ol class="liste-top">
+          <li><span class="numero">1</span><a href="#">Mode : Les chronologie des mode de l'année 2026</a></li>
+          <li><span class="numero">2</span><a href="#">Luxe : Top 10 des objects de luxe les plus insolites</a></li>
+          <li><span class="numero">3</span><a href="#">Horizon : les nouvelles tendances venues d’Asie</a></li>
+          <li><span class="numero">4</span><a href="#">Societe : La France toujours leader mondiale de la mode et du luxe</a></li>
+          <li><span class="numero">5</span><a href="#">Societe : L'IA met-elle en péril le secteur de la mode?</a></li>
         </ol>
       </section>
 
-      <section class="box box--dark">
-        <h2 class="box__title">La newsletter</h2>
+      <section class="bloc-sidebar bloc-newsletter">
+        <h2 class="titre-sidebar">La newsletter</h2>
         <p>Chaque matin, l’essentiel de l’actualité du luxe et des tendances.</p>
-        <form class="newsletter" onsubmit="return false;">
-          <input type="email" placeholder="Votre adresse e-mail" aria-label="Adresse e-mail">
+        <form class="form-newsletter" onsubmit="return false;">
+          <input type="email" placeholder="Votre adresse e-mail">
           <button type="submit">S’inscrire</button>
         </form>
       </section>
 
-      <section class="box">
-        <h2 class="box__title">À lire aussi</h2>
-        <ul class="morelist">
-          <li><span class="kicker">Luxe</span><a href="#">LVMH : L'impact du leader français sur le secteur du luxe.</a></li>
-          <li><span class="kicker">Luxe</span><a href="#">L'object de luxe le plus rare est un brique LEGO?</a></li>
-          <li><span class="kicker">Mode</span><a href="#">Les dernières modes françaises de l'années 2026.</a></li>
+      <section class="bloc-sidebar">
+        <h2 class="titre-sidebar">À lire aussi</h2>
+        <ul class="liste-suggestions">
+          <li>
+            <span class="rubrique-petite">Luxe</span>
+            <a href="#">LVMH : L'impact du leader français sur le secteur du luxe.</a>
+          </li>
+          <li>
+            <span class="rubrique-petite">Luxe</span>
+            <a href="#">L'object de luxe le plus rare est un brique LEGO?</a>
+          </li>
+          <li>
+            <span class="rubrique-petite">Mode</span>
+            <a href="#">Les dernières modes françaises de l'années 2026.</a>
+          </li>
         </ul>
       </section>
     </aside>
 
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <img src="images/logo.png" alt="Luxe &amp; Horizons" class="footer__logo">
-      <pre> Qui sommes-nous?   Cookies   Mentions légales   Nous conctater </pre>
+  <footer class="pied-page">
+    <div class="conteneur">
+      <img src="images/logo.png" alt="Luxe &amp; Horizons" class="footer-logo">
+      <div class="footer-liens">
+        <a href="#">Qui sommes-nous?</a>
+        <a href="#">Cookies</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Nous conctater</a>
+      </div>
     </div>
   </footer>
 
