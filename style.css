@@ -40,7 +40,6 @@ img {
   padding: 0 20px;
 }
 
-/* Barre tout en haut */
 .barre-haut {
   background-color: var(--bleu-nuit);
   color: var(--fond-blanc);
@@ -65,21 +64,17 @@ img {
   color: var(--or);
 }
 
-.btn-connexion {
+.connexion {
   border: 1px solid var(--or);
   padding: 4px 12px;
   color: var(--or);
 }
 
-.btn-connexion:hover {
+.connexion:hover {
   background-color: var(--or);
   color: var(--bleu-nuit);
 }
 
-/* Header et menu */
-.entete {
-  border-bottom: 1px solid var(--bordure);
-}
 
 .logo-zone {
   display: flex;
@@ -170,8 +165,6 @@ img {
   gap: 24px;
   padding: 12px 0;
   margin-bottom: 22px;
-  border-top: 1px solid var(--bordure);
-  border-bottom: 1px solid var(--bordure);
 }
 
 .infos-article strong {
@@ -221,7 +214,6 @@ img {
   font-size: 13px;
   color: var(--gris);
   padding: 8px 0 10px 0;
-  border-bottom: 1px solid var(--bordure);
 }
 
 .credit {
@@ -435,7 +427,7 @@ blockquote cite {
     font-size: 26px;
   }
 
-  .barre-haut-liens a:not(.btn-connexion) {
+  .barre-haut-liens a:not(.connexion) {
     display: none;
   }
 }
